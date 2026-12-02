@@ -61,30 +61,6 @@ streamlit run app.py
 
 The app opens at http://localhost:8501.
 
-## Upload to GitHub
-
-1. Create a new empty repository on GitHub named `number-hunt` (no README, no .gitignore).
-2. In the project folder, run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: NUMBER HUNT"
-git branch -M main
-git remote add origin https://github.com/<your-username>/number-hunt.git
-git push -u origin main
-```
-
-## Deploy to Streamlit Community Cloud
-
-1. Sign in at https://share.streamlit.io with your GitHub account.
-2. Click **Create app** and choose **Deploy a public app from GitHub**.
-3. Select your repository, the `main` branch, and set the main file path to `app.py`.
-4. Click **Deploy**. The first build takes a minute or two.
-5. Every `git push` to `main` redeploys the app automatically.
-
-No secrets or API keys are needed.
-
 ## Troubleshooting
 
 - **`streamlit: command not found`**: activate your virtual environment, or run `python -m streamlit run app.py`.
